@@ -19,7 +19,6 @@
 
 h1 {
         margin: 0;
-        font-size: clamp(1.6rem, 4vw, 3.2rem);
         line-height: 0.95;
         white-space: nowrap;
 }
@@ -45,7 +44,7 @@ h1 span {
 .collection-header__total strong {
         color: #fff;
         font-family: var(--sf-font-display);
-        font-size: 2.2rem;
+        font-size: 2rem;
         line-height: 1;
 }
 
@@ -63,7 +62,7 @@ h1 span {
 .stat-item strong {
         color: #fff;
         font-family: var(--sf-font-display);
-        font-size: 1.7rem;
+        font-size: 1.75rem;
 }
 
 .stat-item--gold strong { color: var(--sf-yellow); }
@@ -89,7 +88,6 @@ h1 span {
 .result-count {
         margin: 0 0 0.55rem;
         color: var(--sf-muted);
-        font-size: 0.85rem;
         letter-spacing: 0.08em;
         text-transform: uppercase;
         white-space: nowrap;

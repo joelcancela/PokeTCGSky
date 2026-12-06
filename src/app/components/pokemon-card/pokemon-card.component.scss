@@ -51,7 +51,6 @@
 .card-info__heading strong {
         overflow: hidden;
         color: #fff;
-        font-size: 0.95rem;
         text-overflow: ellipsis;
         white-space: nowrap;
 }
@@ -67,9 +66,7 @@
         justify-content: flex-start;
         margin-top: 0.3rem;
         min-width: 0;
-        padding: 2px;
         color: var(--sf-muted);
-        font-size: 0.72rem;
         letter-spacing: 0.04em;
         text-transform: uppercase;
 }
@@ -102,7 +99,6 @@
         margin-top: 0.45rem;
         overflow: hidden;
         color: var(--sf-turquoise);
-        font-size: 0.7rem;
         text-overflow: ellipsis;
         white-space: nowrap;
 }
