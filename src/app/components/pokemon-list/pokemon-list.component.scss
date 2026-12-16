@@ -4,7 +4,7 @@
         justify-content: space-between;
         gap: 2rem;
         padding: 2rem 0 2rem;
-        border-bottom: var(--sf-hud-border);
+        border-bottom: var(--nmc-hud-border);
 }
 
 .toolbar-label,
@@ -24,7 +24,7 @@ h1 {
 }
 
 h1 span {
-        color: var(--sf-turquoise);
+        color: var(--nmc-turquoise);
 }
 
 .collection-header__intro {
@@ -37,13 +37,13 @@ h1 span {
         flex-direction: column;
         min-width: 9rem;
         padding-left: 1.5rem;
-        border-left: 2px solid var(--sf-yellow);
-        color: var(--sf-muted);
+        border-left: 2px solid var(--nmc-yellow);
+        color: var(--nmc-muted);
 }
 
 .collection-header__total strong {
         color: #fff;
-        font-family: var(--sf-font-display);
+        font-family: var(--nmc-font-display);
         font-size: 2rem;
         line-height: 1;
 }
@@ -61,13 +61,13 @@ h1 span {
 
 .stat-item strong {
         color: #fff;
-        font-family: var(--sf-font-display);
+        font-family: var(--nmc-font-display);
         font-size: 1.75rem;
 }
 
-.stat-item--gold strong { color: var(--sf-yellow); }
-.stat-item--blue strong { color: var(--sf-turquoise); }
-.stat-item--red strong { color: var(--sf-danger); }
+.stat-item--gold strong { color: var(--nmc-yellow); }
+.stat-item--blue strong { color: var(--nmc-turquoise); }
+.stat-item--red strong { color: var(--nmc-danger); }
 
 .collection-toolbar {
         display: flex;
@@ -87,7 +87,7 @@ h1 span {
 
 .result-count {
         margin: 0 0 0.55rem;
-        color: var(--sf-muted);
+        color: var(--nmc-muted);
         letter-spacing: 0.08em;
         text-transform: uppercase;
         white-space: nowrap;
