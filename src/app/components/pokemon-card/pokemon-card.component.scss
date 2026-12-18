@@ -67,8 +67,6 @@
         margin-top: 0.3rem;
         min-width: 0;
         color: var(--nmc-muted);
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
 }
 
 .card-info__details > span:first-child {
@@ -87,7 +85,6 @@
 .card-info__details .nmc-chip {
         display: block;
         max-width: 100%;
-        line-height: 1.3;
         overflow-wrap: anywhere;
         text-align: left;
         white-space: normal;

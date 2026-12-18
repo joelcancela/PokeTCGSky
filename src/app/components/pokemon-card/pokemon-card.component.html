@@ -58,8 +58,8 @@
     <span class="nmc-chip-wrap"><span class="nmc-chip nmc-chip-filled">x{{ pokemon.qty }}</span></span>
   </div>
   <div class="card-info__details">
-    <span>{{ pokemon.set?.['name'] || pokemon.set?.['id'] || pokemon.id }}</span>
+    <span class="nmc-label">{{ pokemon.set?.['name'] || pokemon.set?.['id'] || pokemon.id }}</span>
     <span *ngIf="pokemon.rarity" class="nmc-chip-wrap" style="--chip-color: var(--nmc-yellow)"><span class="nmc-chip">{{ pokemon.rarity }}</span></span>
   </div>
-  <span *ngIf="pokemon.location" class="location-label">{{ pokemon.location }}</span>
+  <span *ngIf="pokemon.location" class="location-label nmc-label">{{ pokemon.location }}</span>
 </div>
