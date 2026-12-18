@@ -70,6 +70,7 @@
 }
 
 .card-info__details > span:first-child {
+        flex: 0 0 100%;
         min-width: 0;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -91,11 +92,20 @@
 }
 
 .location-label {
-        display: inline-block;
         max-width: 100%;
         margin-top: 0.45rem;
+        margin-left: -0.35rem;
         overflow: hidden;
-        color: var(--nmc-turquoise);
+        color: var(--nmc-white);
         text-overflow: ellipsis;
         white-space: nowrap;
+}
+
+.location-label--gengar-deck {
+        background-color: #5a4a9c;
+}
+
+.location-label--steel-water-deck {
+        background-color: #103973;
+        background-image: linear-gradient(90deg, #103973, #bdcdc5);
 }

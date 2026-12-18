@@ -54,12 +54,17 @@
 
 <div class="card-info">
   <div class="card-info__heading">
-    <strong>{{ pokemon.name }}</strong>
+    <strong class="nmc-label">{{ pokemon.name }}</strong>
     <span class="nmc-chip-wrap"><span class="nmc-chip nmc-chip-filled">x{{ pokemon.qty }}</span></span>
   </div>
   <div class="card-info__details">
-    <span class="nmc-label">{{ pokemon.set?.['name'] || pokemon.set?.['id'] || pokemon.id }}</span>
+    <span>{{ pokemon.set?.['name'] || pokemon.set?.['id'] || pokemon.id }}</span>
     <span *ngIf="pokemon.rarity" class="nmc-chip-wrap" style="--chip-color: var(--nmc-yellow)"><span class="nmc-chip">{{ pokemon.rarity }}</span></span>
   </div>
-  <span *ngIf="pokemon.location" class="location-label nmc-label">{{ pokemon.location }}</span>
+  <span
+    *ngIf="pokemon.location"
+    class="location-label nmc-trigger nmc-label"
+    [class.location-label--gengar-deck]="pokemon.location === 'Gengar Deck'"
+    [class.location-label--steel-water-deck]="pokemon.location === 'Steel-Water Deck'"
+  >{{ pokemon.location }}</span>
 </div>
